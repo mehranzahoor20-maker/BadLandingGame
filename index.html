@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Bad Landing</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#151123;color:#fff1d1;font:bold 15px monospace;display:grid;place-items:center;min-height:100svh}
+main{width:min(960px,94vw,160vh);padding:12px 0}header,footer,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+h1{font:1000 italic clamp(21px,5vw,44px)/1 Arial,sans-serif;letter-spacing:-.06em;margin:0 auto 0 0;text-shadow:3px 3px #903453}
+em{color:#ff8661}button{font:inherit;background:#302744;color:inherit;border:1px solid #605173;border-radius:7px;padding:9px 13px;cursor:pointer;touch-action:none;user-select:none}
+button:hover,button:active{background:#61406b}canvas{display:block;width:100%;image-rendering:pixelated;border-radius:9px;margin:14px 0;box-shadow:0 4px #473253}
+nav{margin-top:18px}b{color:#ff966b}#count{margin-left:auto}footer{color:#bfaed6;font-size:13px}#tip{margin-left:auto;color:#ffcc83}
+aside{display:none;gap:10px;margin-top:12px}aside button{width:24%;font-size:22px}aside button:last-child{margin-left:auto;width:36%}
+@media(pointer:coarse),(max-width:700px){aside{display:flex}footer span:first-child{display:none}button{padding:8px}body{font-size:12px}header,nav{gap:6px}}
+</style>
+<main>
+<header><h1>BAD <em>LANDING</em></h1><button id=sound>Sound on</button><button id=retry>↻ Retry</button></header>
+<nav><b id=num></b><span id=nameTag></span><span id=count></span></nav>
+<canvas width=480 height=240 aria-label="Jump across rooftops to reach the glowing mint portal"></canvas>
+<footer><span>← → Move &nbsp; SPACE Jump &nbsp; R Retry</span><span id=tip></span></footer>
+<aside><button data-key=ArrowLeft>◀</button><button data-key=ArrowRight>▶</button><button data-key=Space>Jump</button></aside>
+</main>
+<script src="game.js"></script></html>
